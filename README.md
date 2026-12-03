@@ -7,6 +7,7 @@ nano ~/.bashrc
 কার্যকর করতে লিখুন: source ~/.bashrc
 এখন থেকে টার্মিনালে শুধু update লিখলেই পুরো সিস্টেম আপডেট হয়ে যাবে!
 
+---
 #ncdu (NCurses Disk Usage) — হার্ডড্রাইভের জায়গা খালি করার স্মার্ট উপায়
 
 sudo apt install ncdu
