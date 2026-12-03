@@ -10,7 +10,7 @@ nano ~/.bashrc
 
 # ncdu (NCurses Disk Usage) — হার্ডড্রাইভের জায়গা খালি করার স্মার্ট উপায়
 
-sudo apt install ncdu
+```sudo apt install ncdu```
 
 use ncdu
 ---
